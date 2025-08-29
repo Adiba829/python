@@ -1,8 +1,13 @@
-def greet(name):
-    return f"Hello, {name}!"
+def add(*numbers):
+    ans = 0
+    for num in numbers:   # iterate over all arguments
+        ans += num
+    return ans
 
-print(greet("Adde"))
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-def greet(name="devloper"):
-    return f"Hello, {name}!"
-print(greet())  # Hello, Developer
+sum1 = add(a, b, 8)   # using three arguments
+sum2 = add(a, b)      # using two arguments
+
+print(sum1, sum2)
