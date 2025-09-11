@@ -34,11 +34,20 @@
 # 123456
 # 1234567
 
-n = int(input("Enter row"))
-for row in range(n):
-    for num in range(n):
-        if num <= n - ( row + 2 ):
-            print(" ", end="")
-        else:
-            print("*", end="")
-    print("")
+# n = int(input("Enter row"))
+# for row in range(n):
+#     for num in range(n):
+#         if num <= n - ( row + 2 ):
+#             print(" ", end="")
+#         else:
+#             print("*", end="")
+#     print("")
+# Enter row8
+#        *
+#       **
+#      ***
+#     ****
+#    *****
+#   ******
+#  *******
+# ********

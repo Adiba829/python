@@ -5,4 +5,5 @@ for i in range(n):
         print("o", end="")
     else :
         print("&", end="")
-print("");
+print("")
+
